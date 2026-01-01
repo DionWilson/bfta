@@ -1,0 +1,69 @@
+![Bitcoin For The Arts](BITCOIN-ARTS-LOGO-Gold%20(3))
+
+# Bitcoin-For-The-Arts
+
+**Bitcoin For The Arts, Inc. – 501(c)(3) Nonprofit**  
+*The **first** nonprofit paying artists in Bitcoin.*  
+*55/30/10/5 Rule | 100% On-Chain | 100% Open-Source*
+
+---
+
+### **Our Mission**
+> **“In the sovereign spirit of Bitcoin—uncensorable money for uncensorable minds—we ignite a self-sustaining global renaissance in art.**  
+> **Through Bitcoin micro-grants, performance workshops, and live + digital productions, we back sovereign creators across visual arts, theater, dance, music, writing, storytelling, and film. We favor low time preference work—timeless craft that resists censorship and celebrates financial freedom through Bitcoin-aligned innovation. Every donation fuels direct support to creators, powers exhibitions and residencies, and plants a seed in a permanent Bitcoin reserve—building an endowment for human creativity that no institution or inflation can touch.”**
+
+---
+
+### **What We Do**
+- **55%**Staking art on sound money
+- **30%** → **workshops, residencies, co-productions** with BAM, Whitney, Carnegie  
+- **10%** → **operations**  
+- **5%** → **HODL Vault** (1 BTC by 2030)  
+
+---
+
+### **Live Treasury**
+[github.com/Bitcoin-For-The-Arts/bitcoinforthearts-treasury](https://github.com/Bitcoin-For-The-Arts/bitcoinforthearts-treasury)  
+- **HODL Vault:** `bc1qarts...` (3-of-5 multisig)  
+- **Live Balance:** Updated hourly  
+- **Grants Paid:** 0 → 750 artists by 2028  
+- **Donor Leaderboard:** Public or anonymous  
+
+**Donate BTC → `bc1qarts...`** *(tax-deductible Dec 2025)*
+
+---
+
+### **Donor Perks**
+- **All donors:** Named in [leaderboard.csv](donors/leaderboard.csv)  
+- **≥ 0.01 BTC:** Digital thank-you card  
+- **≥ 1 BTC:** Name a grant + steel seed backup
+
+---
+
+### **The 55/30/10/5 Rule**
+| **Use** | **%** | **Purpose** |
+|--------|------|------------|
+| Artist Grants | 55% | BTC to creators |
+| Programs | 30% | Workshops, residencies, co-productions |
+| Admin | 10% | Compliance & ops |
+| HODL Vault | 5% | 1 BTC by 2030 |
+
+---
+
+### **Stacking Culture on Sound Money**
+- **No fiat**  
+- **No VCs**  
+- **No inflation**  
+- **No gatekeepers**  
+
+---
+
+**X:** [@Orangepillman](https://x.com/Orangepillman)  
+**Email:** hello@bitcoinforthearts.org  
+
+---
+
+> **“The NEA of the Bitcoin Era.”**  
+> **First. Transparent. Unstoppable.**
+
+**November 16, 2025 | 12:40 AM EST | New York, NY**
